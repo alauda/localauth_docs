@@ -58,7 +58,7 @@
     "docs/en/overview/intro.mdx": {
       "sha256": "52ecdb51a1f6e4250573601dd6d35a267e9148895d3002e2be8bb1d3283f78b0",
       "size": 1716,
-      "description": "Introduces the Alauda Container Platform Cluster Authentication Cluster Plugin as a standalone authentication service that keeps Kubernetes cluster login working when the `global` cluster fails, preserving pre-failure user permissions (groups excluded). Lists key features (independent auth service, OIDC/LDAP IdP support, AC CLI >= 1.1 integration, HA design) and business-continuity / disaster-recovery use cases tied to enterprise LDAP/Active Directory and OpenID Connect providers.",
+      "description": "Introduces the Alauda Container Platform Cluster Authentication Cluster Plugin as a standalone authentication service that keeps Kubernetes cluster login working when the `global` cluster fails, preserving pre-failure user permissions (groups excluded). Lists key features (independent auth service, OIDC/LDAP IdP support, AC CLI >= 1.1 integration, HA design) and service-continuity / disaster-recovery use cases tied to enterprise LDAP/Active Directory and OpenID Connect providers.",
       "generation_method": "ai_agent_reading",
       "updated_at": "2026-12-09T09:44:53Z"
     },
